@@ -18,3 +18,7 @@ Creative technologist at [MediaPro Technologies](https://mediaprotechnologies.co
 | [yomu](https://github.com/Risu-swift/yomu) | Terminal manga and manhwa reader in Rust, with real images in the terminal |
 | [lean-plugin](https://github.com/Risu-swift/lean-plugin) | Claude Code plugin for a token-lean workflow |
 | [Physarum-Odin](https://github.com/Risu-swift/Physarum-Odin) | Slime mold simulation in Odin |
+
+**Contributions**
+- [raylib #6118](https://github.com/raysan5/raylib/pull/6118): fixed the asymmetry in `ImageDrawCircle()`
+- [ols #1650](https://github.com/DanielGavin/ols/pull/1650): attribute completion for the Odin language server
